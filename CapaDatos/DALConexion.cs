@@ -9,7 +9,7 @@ namespace CapaDatos
 {
     public class DALConexion
     {
-        private SqlConnection Conexion = new SqlConnection("Data Source= DESKTOP-3S9RGO3\\SQLEXPRESS;Initial Catalog=BD_TEST;Integrated Security=True;Encrypt=False;");
+        private SqlConnection Conexion = new SqlConnection("Data Source=DESKTOP-3S9RGO3\\SQLEXPRESS;Initial Catalog=BD_TEST;Integrated Security=True;Encrypt=False;");
         public SqlConnection OpenConnection()
         {
             if (Conexion.State == System.Data.ConnectionState.Closed)
