@@ -170,5 +170,17 @@ namespace CapaPresentación
                                 MessageBoxIcon.Warning);
             }
         }
+
+        private void dataGridView1_CellClick(object sender, DataGridViewCellEventArgs e)
+        {
+            idProducto = Convert.ToInt32(dataGridView1.CurrentRow.Cells["id"].Value);
+
+            txtNombre.Text = dataGridView1.CurrentRow.Cells["nombre"].Value.ToString();
+            txtCantidad.Text = dataGridView1.CurrentRow.Cells["cantidad"].Value.ToString();
+        }
+        private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
     }
 }
